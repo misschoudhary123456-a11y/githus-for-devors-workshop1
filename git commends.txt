@@ -1,0 +1,23 @@
+git status
+  117  init init
+  118  git add .
+  119  python testing.py
+  120  clear
+  121  ls -l
+  122  git init
+  123  git init
+  124  git status
+  125  git init
+  126  git ls-l
+  127  git init
+  128  git status
+  129  git status
+  130  git add .
+  131  git add testing.py
+  132  git status
+  133  git commit -m " adding textinf file"
+  134  git status
+  135  git status
+  136  git restore testing.py
+  137  git status
+  138  history
